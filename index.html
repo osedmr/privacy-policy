@@ -5,8 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AdWall X gizlilik politikası</title>
 <meta name="claude:search" content="Privacy policy of the AdWall X ad and tracker blocker for Android and iOS, in Turkish and English. It explains what stays on the phone, what leaves it, which services are used and how long data is kept. A dark page with a two-column overview of on-device and off-device data, followed by the full policy text. Also called gizlilik politikası or privacy notice.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700&family=Inter:wght@400;600&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0d10);--ink:light-dark(#14161a,#f9fafb);--muted:light-dark(#4b5563,#9ca3af);--card:light-dark(#f4f5fb,#14171d);--line:light-dark(#e3e5ee,#2a313c);--accent:light-dark(#4f46e5,#818cf8);--ok:#10b981;--out:#f59e0b}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -85,7 +83,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;text-a
     <ul>
      <li><b>Engellenmeyen DNS sorguları</b><span>Şifreli olarak seçtiğin DNS sağlayıcısına.</span></li>
      <li><b>Liste indirmeleri</b><span>Engelleme listeleri GitHub'dan veya senin eklediğin adresten.</span></li>
-     <li><b>Anonim kullanım olayları</b><span>Firebase Analytics. Alan adı veya sorgu içermez.</span></li>
+     <li><b>Kullanım olayları</b><span>Firebase Analytics, rastgele bir kimlikle. Alan adı veya sorgu içermez.</span></li>
      <li><b>Satın alma doğrulaması</b><span>Yalnızca işlem numarası, Google'a veya Apple'a sorulmak üzere.</span></li>
      <li><b>Bildirim ve yapılandırma</b><span>Firebase Cloud Messaging ve Remote Config.</span></li>
     </ul>
@@ -114,7 +112,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;text-a
   <li><b>Link kontrolü:</b> kontrol ettiğin linkler cihazdaki listelerle incelenir ve hiçbir yere gönderilmez.</li>
   <li><b>Yüklü uygulamalar (yalnızca Android):</b> uygulama listesi, sorguları uygulamalarla eşlemek ve uygulama bazında kontrol sunmak için cihazda okunur; dışarı gönderilmez.</li>
  </ul>
- <p>Uygulamayı sildiğinde bu verilerin tamamı cihazından silinir.</p>
+ <p>Uygulamayı sildiğinde bu verilerin tamamı cihazından silinir. Android'de 1.2.9'dan sonraki sürümlerde bu veriler Google bulut yedeğine dahil edilmez. 1.2.9 ve önceki sürümlerde, cihaz yedeklemen açıksa ayarların, kuralların ve listelerin kendi Google yedeğine girebilir; DNS kayıtların girmez. Bu yedeğe biz erişemeyiz. Telefon değiştirirken doğrudan aktarım yaparsan ayarların yeni telefonuna taşınabilir. iOS'ta cihaz yedeklemen açıksa uygulama verileri kendi iCloud veya bilgisayar yedeğine girebilir; bu yedeğe biz erişemeyiz.</p>
 
  <h2 id="tr-disari">Telefonundan çıkan veriler</h2>
  <h3>DNS çözümleme</h3>
@@ -122,11 +120,11 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;text-a
  <h3>Liste güncellemeleri</h3>
  <p>Engelleme listeleri GitHub (raw.githubusercontent.com) üzerinden indirilir. Kendi eklediğin listeler doğrudan senin girdiğin adresten indirilir. Bu sunucular, her indirmede olduğu gibi, IP adresini görebilir.</p>
  <h3>Kullanım analitiği</h3>
- <p>Uygulamayı geliştirmek için Firebase Analytics (Google) ile anonim kullanım olayları toplarız. Örnekler: açılan ekran, korumanın açılması ya da kapatılması, Pro sayfasının görüntülenmesi, satın almanın başlaması ve tamamlanması, günlük limitin dolması. Firebase bunlara standart cihaz bilgilerini ekler: uygulama örneği kimliği, cihaz modeli, işletim sistemi sürümü, dil, IP adresinden tahmin edilen ülke. <b>Alan adları, DNS sorguları, uygulama listen ve kuralların analitiğe gönderilmez.</b> Reklam kimliği toplanmaz: Android'de reklam kimliği izni uygulamadan kaldırılmıştır, iOS'ta takip izni istenmez.</p>
+ <p>Uygulamayı geliştirmek için Firebase Analytics (Google) ile kullanım olayları toplarız. Bu olaylar adınla ya da bir hesapla değil, rastgele bir uygulama örneği kimliğiyle ilişkilidir. Örnekler: açılan ekran, korumanın açılması ya da kapatılması, Pro sayfasının görüntülenmesi, satın almanın başlaması ve tamamlanması, günlük limitin dolması. Firebase bunlara standart cihaz bilgilerini ekler: uygulama örneği kimliği, cihaz modeli, işletim sistemi sürümü, dil, IP adresinden tahmin edilen ülke. <b>Alan adları, DNS sorguları, uygulama listen ve kuralların analitiğe gönderilmez.</b> Reklam kimliği toplanmaz: Android'de reklam kimliği izni uygulamadan kaldırılmıştır, iOS'ta takip izni istenmez. Android'de 1.2.9'dan sonraki sürümlerde kullanım istatistiklerini Ayarlar › Gizlilik ve genel bölümünden kapatabilirsin.</p>
  <h3>Bildirimler ve yapılandırma</h3>
  <p>Duyurular Firebase Cloud Messaging ile gönderilir. Bunun için cihazına bir bildirim belirteci atanır ve uygulama dilinle eşleşen bir konuya (örneğin Türkçe için) abone olunur. Gece raporu, tehdit uyarısı ve deneme hatırlatması gibi bildirimler cihazında oluşturulur. Firebase Remote Config ile özellik ayarları (örneğin günlük limit) indirilir; bu sırada kişisel veri gönderilmez.</p>
  <h3>Destek</h3>
- <p>Telegram botumuzu kullanırsan mesajlaşma Telegram üzerinden yapılır ve Telegram'ın gizlilik politikası geçerlidir. Bot hiçbir mesajı ya da kullanıcı bilgisini saklamaz; yalnızca seçtiğin dil düğme bağlantılarında taşınır.</p>
+ <p>Telegram botumuzu kullanırsan mesajlaşma Telegram üzerinden yapılır ve Telegram'ın gizlilik politikası geçerlidir. Bot, Cloudflare Workers üzerinde çalışır; mesajlar yanıtlanırken oradan geçer. Bot hiçbir mesajı ya da kullanıcı bilgisini saklamaz; yalnızca seçtiğin dil düğme bağlantılarında taşınır.</p>
 
  <h2 id="tr-odeme">Satın almalar</h2>
  <p>Pro satın almaları Google Play veya App Store tarafından işlenir. Ödeme bilgilerini görmeyiz ve saklamayız.</p>
@@ -194,7 +192,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;text-a
     <ul>
      <li><b>DNS queries that are not blocked</b><span>Encrypted, to the DNS provider you choose.</span></li>
      <li><b>List downloads</b><span>Blocklists from GitHub or from addresses you add.</span></li>
-     <li><b>Anonymous usage events</b><span>Firebase Analytics. No domains or queries.</span></li>
+     <li><b>Usage events</b><span>Firebase Analytics, under a random ID. No domains or queries.</span></li>
      <li><b>Purchase verification</b><span>Only a transaction id, checked with Google or Apple.</span></li>
      <li><b>Notifications and configuration</b><span>Firebase Cloud Messaging and Remote Config.</span></li>
     </ul>
@@ -223,7 +221,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;text-a
   <li><b>Link check:</b> links you check are compared against the lists on your device and are not sent anywhere.</li>
   <li><b>Installed apps (Android only):</b> the app list is read on the device to match queries to apps and offer per-app control; it is not sent anywhere.</li>
  </ul>
- <p>Uninstalling the app removes all of this from your device.</p>
+ <p>Uninstalling the app removes all of this from your device. On Android, versions after 1.2.9 leave this data out of Google cloud backups. In 1.2.9 and earlier, if device backup is on, your settings, rules and lists may be part of your own Google backup; your DNS log is not. We cannot access that backup. If you transfer directly to a new phone, your settings may move with you. On iOS, if device backup is on, app data may be part of your own iCloud or computer backup, which we cannot access.</p>
 
  <h2 id="en-leaves">Data that leaves your phone</h2>
  <h3>DNS resolution</h3>
@@ -231,11 +229,11 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;text-a
  <h3>List updates</h3>
  <p>Blocklists are downloaded from GitHub (raw.githubusercontent.com). Lists you add are downloaded straight from the address you entered. As with any download, these servers can see your IP address.</p>
  <h3>Usage analytics</h3>
- <p>To improve the app we collect anonymous usage events with Firebase Analytics (Google). Examples: which screen was opened, protection turned on or off, the Pro page viewed, a purchase started or completed, the daily limit reached. Firebase adds standard device information: an app instance ID, device model, OS version, language and a country estimated from the IP address. <b>Domains, DNS queries, your app list and your rules are never sent to analytics.</b> No advertising ID is collected: the Android app has the advertising ID permission removed, and the iOS app does not ask for tracking permission.</p>
+ <p>To improve the app we collect usage events with Firebase Analytics (Google). They are tied to a random app instance ID, not to your name or an account. Examples: which screen was opened, protection turned on or off, the Pro page viewed, a purchase started or completed, the daily limit reached. Firebase adds standard device information: an app instance ID, device model, OS version, language and a country estimated from the IP address. <b>Domains, DNS queries, your app list and your rules are never sent to analytics.</b> No advertising ID is collected: the Android app has the advertising ID permission removed, and the iOS app does not ask for tracking permission. On Android, in versions after 1.2.9, you can turn usage statistics off in Settings › Privacy and general.</p>
  <h3>Notifications and configuration</h3>
  <p>Announcements are sent with Firebase Cloud Messaging. For this your device gets a notification token and is subscribed to a topic that matches the app language. The night report, threat alerts and the trial reminder are created on your device. Feature settings (such as the daily limit) are downloaded with Firebase Remote Config; no personal data is sent for this.</p>
  <h3>Support</h3>
- <p>If you use our Telegram bot, messages go through Telegram and Telegram's privacy policy applies. The bot stores no messages and no user information; only your chosen language travels inside its button links.</p>
+ <p>If you use our Telegram bot, messages go through Telegram and Telegram's privacy policy applies. The bot runs on Cloudflare Workers, so messages pass through it while being answered. The bot stores no messages and no user information; only your chosen language travels inside its button links.</p>
 
  <h2 id="en-purchases">Purchases</h2>
  <p>Pro purchases are processed by Google Play or the App Store. We never see or store payment details.</p>
