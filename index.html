@@ -1,54 +1,298 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SentinelWall - Gizlilik Politikası</title>
-    <style>
-        body { font-family: sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; }
-        h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
-        h2 { color: #2980b9; margin-top: 25px; }
-        p { margin-bottom: 15px; }
-        .highlight { background-color: #f8f9fa; padding: 15px; border-left: 5px solid #3498db; font-style: italic; }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AdWall X gizlilik politikası</title>
+<meta name="claude:search" content="Privacy policy of the AdWall X ad and tracker blocker for Android and iOS, in Turkish and English. It explains what stays on the phone, what leaves it, which services are used and how long data is kept. A dark page with a two-column overview of on-device and off-device data, followed by the full policy text. Also called gizlilik politikası or privacy notice.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700&family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0d10);--ink:light-dark(#14161a,#f9fafb);--muted:light-dark(#4b5563,#9ca3af);--card:light-dark(#f4f5fb,#14171d);--line:light-dark(#e3e5ee,#2a313c);--accent:light-dark(#4f46e5,#818cf8);--ok:#10b981;--out:#f59e0b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1040px;margin:0 auto}
+.hero{background:#0b0d10;color:#f9fafb;border-bottom:1px solid #2a313c}
+.hero .top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.brand{display:flex;align-items:center;gap:10px;font:700 18px/1 "Inter Tight",Inter,sans-serif}
+.brand svg{width:30px;height:30px}
+.lang{display:flex;gap:6px}
+.lang a{color:#9ca3af;text-decoration:none;border:1px solid #2a313c;border-radius:999px;padding:9px 16px;min-height:44px;display:inline-flex;align-items:center;font-weight:600}
+.lang a[aria-current=true]{color:#fff;background:#6366f1;border-color:#6366f1}
+.lang a:focus-visible,a:focus-visible{outline:2px solid #818cf8;outline-offset:2px}
+h1{font:700 clamp(32px,5vw,50px)/1.05 "Inter Tight",Inter,sans-serif;margin:0 0 14px;max-width:18ch}
+.lead{font-size:18px;color:#d1d5db;max-width:62ch;margin:0 0 28px}
+.flow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.box{background:#14171d;border:1px solid #2a313c;border-radius:18px;padding:20px}
+.box h2{font:700 19px/1.2 "Inter Tight",Inter,sans-serif;margin:0 0 4px;display:flex;align-items:center;gap:8px}
+.box h2 i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.box p{margin:0 0 12px;color:#9ca3af;font-size:15px}
+.box ul{margin:0;padding:0;list-style:none}
+.box li{padding:9px 0;border-top:1px solid #2a313c;font-size:15px}
+.box li b{display:block;font-weight:600;color:#f9fafb}
+.box li span{color:#9ca3af}
+.never{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}
+.never span{border:1px solid #2a313c;border-radius:999px;padding:6px 12px;font-size:14px;color:#d1d5db}
+.updated{color:#9ca3af;font-size:14px;margin:20px 0 0}
+nav.scroll{display:flex;gap:6px;white-space:nowrap;border-bottom:1px solid var(--line);padding:10px max(5vw,16px);background:var(--bg)}
+nav.scroll a{flex:none;color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:8px;font-size:14px}
+nav.scroll a:hover{color:var(--accent)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:2}}
+article{max-width:720px;margin:0 auto}
+article h2{font:700 24px/1.2 "Inter Tight",Inter,sans-serif;margin:40px 0 10px}
+article h2:first-child{margin-top:0}
+article h3{font-size:17px;margin:22px 0 6px}
+article p,article li{color:var(--ink)}
+article ul{padding-left:20px}
+article li{margin:5px 0}
+article a{color:var(--accent)}
+.note{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--muted);font-size:15px}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;text-align:center}
+[hidden]{display:none!important}
+@media(max-width:720px){.flow{grid-template-columns:minmax(0,1fr)}}
+</style>
 </head>
 <body>
 
-    <h1>Gizlilik Politikası</h1>
-    <p><strong>Son Güncelleme:</strong> 3 Mart 2026</p>
-
-    <p>SentinelWall uygulaması olarak gizliliğinize en üst düzeyde önem veriyoruz. Bu politika, uygulamamızın işleyişi ve verilerinizle ilgili yaklaşımımızı açıklar.</p>
-
-    <div class="highlight">
-        <strong>Özet:</strong> SentinelWall, kişisel verilerinizi toplamaz, saklamaz veya üçüncü taraflarla paylaşmaz. Tüm veri işleme süreçleri tamamen cihazınızın içinde gerçekleşir.
-    </div>
-
-    <h2>1. VpnService Kullanımı</h2>
-    <p>SentinelWall, temel işlevini yerine getirmek için Android <strong>VpnService</strong> API'sini kullanır. Bu servisin kullanım amacı şudur:</p>
+<!-- ===================== TÜRKÇE ===================== -->
+<div id="tr-page" lang="tr">
+<header class="hero band">
+ <div class="wrap">
+  <div class="top">
+   <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 7v8c0 7.5 5.1 13.6 12 15 6.9-1.4 12-7.5 12-15V7z" fill="#6366f1"/><path d="m10.5 16 4 4 7-8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>AdWall X</div>
+   <div class="lang"><a href="#tr" aria-current="true">Türkçe</a><a href="#en">English</a></div>
+  </div>
+  <h1>Tarama geçmişin telefonunda kalır</h1>
+  <p class="lead">AdWall X reklam ve izleyicileri telefonunun içinde, DNS düzeyinde engeller. Hesap açtırmayız, reklam göstermeyiz ve hangi siteleri açtığını sunucularımıza göndermeyiz. Aşağıda neyin cihazında kaldığını, neyin hangi amaçla dışarı çıktığını bulabilirsin.</p>
+  <div class="flow">
+   <section class="box">
+    <h2><i style="background:var(--ok)"></i>Telefonunda kalır</h2>
+    <p>Yalnızca cihazında saklanır, kimseye gönderilmez.</p>
     <ul>
-        <li>Cihaz genelinde reklamları ve izleyicileri (trackers) DNS seviyesinde engellemek.</li>
-        <li>Kullanıcının belirlediği uygulamaların internet erişimini kısıtlamak (Firewall).</li>
+     <li><b>DNS sorgu kayıtları</b><span>Alan adı, zaman ve karar. 7 gün sonra silinir.</span></li>
+     <li><b>İstatistikler ve raporlar</b><span>Engellenen sayılar, dijital ayak izi, koruma raporu.</span></li>
+     <li><b>Kuralların, listelerin, odak programların</b><span>Ve tüm ayarların.</span></li>
+     <li><b>Link kontrolü</b><span>Linkler cihazda incelenir.</span></li>
+     <li><b>Uygulama listesi (Android)</b><span>Sorguları uygulamalarla eşlemek için, cihazda.</span></li>
     </ul>
-    <p><strong>Önemli:</strong> Oluşturulan VPN tüneli tamamen "yerel" (local) bir tüneldir. Trafiğiniz hiçbir uzak sunucuya yönlendirilmez, şifrelenmiş verileriniz çözülmez ve internet hızınız bu işlemden olumsuz etkilenmez.</p>
-
-    <h2>2. Veri Toplama ve Paylaşma</h2>
-    <p>Uygulamamız tasarımsal olarak "Zero-Knowledge" (Sıfır Bilgi) prensibiyle çalışır:</p>
+   </section>
+   <section class="box">
+    <h2><i style="background:var(--out)"></i>Telefonundan çıkar</h2>
+    <p>Yalnızca hizmetin çalışması için, şu amaçlarla.</p>
     <ul>
-        <li><strong>Kişisel Bilgiler:</strong> İsim, e-posta, telefon numarası veya konum gibi hiçbir kişisel bilgi istenmez ve toplanmaz.</li>
-        <li><strong>Trafik Logları:</strong> Engellenen bağlantıların kayıtları sadece sizin görebilmeniz için cihazınızdaki yerel veritabanında (SQLite) tutulur. Bu veriler cihaz dışına asla çıkmaz.</li>
-        <li><strong>Üçüncü Taraf Paylaşımı:</strong> Hiçbir veriniz reklam ağları, veri simsarları veya resmi kurumlarla paylaşılmaz.</li>
+     <li><b>Engellenmeyen DNS sorguları</b><span>Şifreli olarak seçtiğin DNS sağlayıcısına.</span></li>
+     <li><b>Liste indirmeleri</b><span>Engelleme listeleri GitHub'dan veya senin eklediğin adresten.</span></li>
+     <li><b>Anonim kullanım olayları</b><span>Firebase Analytics. Alan adı veya sorgu içermez.</span></li>
+     <li><b>Satın alma doğrulaması</b><span>Yalnızca işlem numarası, Google'a veya Apple'a sorulmak üzere.</span></li>
+     <li><b>Bildirim ve yapılandırma</b><span>Firebase Cloud Messaging ve Remote Config.</span></li>
     </ul>
+   </section>
+  </div>
+  <div class="never"><span>Hesap yok</span><span>Reklam yok</span><span>Reklam kimliği toplanmaz</span><span>Veri satışı yok</span><span>Tarama geçmişi sunucuya gitmez</span></div>
+  <p class="updated">Son güncelleme: 18 Aralık 2026 · Android ve iOS için geçerlidir.</p>
+ </div>
+</header>
 
-    <h2>3. Veri Güvenliği</h2>
-    <p>Tüm filtreleme işlemleri gerçek zamanlı olarak cihazın işlemcisi üzerinde yapılır. Uygulamanın bir backend sunucusu bulunmadığı için siber saldırılara karşı verileriniz fiziksel olarak güvendedir.</p>
+<nav class="scroll" aria-label="Bölümler">
+ <a href="#tr-kapsam">Kapsam</a><a href="#tr-cihaz">Cihazda</a><a href="#tr-disari">Dışarı çıkan</a><a href="#tr-odeme">Ödeme</a><a href="#tr-yapmayiz">Yapmadıklarımız</a><a href="#tr-sure">Saklama</a><a href="#tr-haklar">Hakların</a><a href="#tr-iletisim">İletişim</a>
+</nav>
 
-    <h2>4. Çocukların Gizliliği</h2>
-    <p>Uygulamamız kişisel veri toplamadığı için her yaş grubu tarafından güvenle kullanılabilir.</p>
+<main class="band">
+<article>
+ <h2 id="tr-kapsam">Kapsam</h2>
+ <p>Bu politika AdWall X'in Android ve iOS uygulamalarını, uygulamanın kullandığı sunucu fonksiyonlarını ve Telegram destek botunu (@AdWallXBot) kapsar. "Biz" ifadesi AdWall X geliştiricisi Osman Demir'i anlatır. Bu politikada açıkça yazılmayan bir amaçla veri toplamayız.</p>
 
-    <h2>5. İletişim</h2>
-    <p>Bu politika hakkında sorularınız için bizimle iletişime geçebilirsiniz:</p>
-    <p><strong>Geliştirici:</strong> Osman Demir<br>
-    <strong>E-posta:</strong> osefe47@gmail.com</p>
+ <h2 id="tr-cihaz">Telefonunda kalan veriler</h2>
+ <p>Koruma, telefonunda çalışan yerel bir VPN bağlantısı ile sağlanır. Bu bağlantı yalnızca DNS sorgularını işler; trafiğin uzak bir VPN sunucusuna yönlendirilmez. Aşağıdakiler yalnızca cihazında saklanır ve bize gönderilmez:</p>
+ <ul>
+  <li><b>DNS sorgu kayıtları:</b> sorgulanan alan adı, zaman, engellenip engellenmediği ve hangi listenin ya da kuralın karar verdiği. Android'de sorguyu yapan uygulama da kaydedilir. Kayıtlar 7 gün sonra silinir. Varsayılan olarak yalnızca engellenen sorgular kaydedilir; izin verilen sorguların kaydı ayarlardan açılıp kapatılabilir.</li>
+  <li><b>İstatistikler:</b> engelleme sayıları, günlük limit kullanımı, dijital ayak izi (izleyici şirketler ve ülkeleri) ve koruma raporu bu kayıtlardan cihazda hesaplanır. Rapor için günlük özetler 30 gün tutulur. Rapor dışa aktarıldığında dosya yalnızca senin seçtiğin yere kaydedilir.</li>
+  <li><b>Ayarların:</b> kuralların, eklediğin listeler, odak programların, seçtiğin DNS sağlayıcısı ve diğer tercihlerin.</li>
+  <li><b>Link kontrolü:</b> kontrol ettiğin linkler cihazdaki listelerle incelenir ve hiçbir yere gönderilmez.</li>
+  <li><b>Yüklü uygulamalar (yalnızca Android):</b> uygulama listesi, sorguları uygulamalarla eşlemek ve uygulama bazında kontrol sunmak için cihazda okunur; dışarı gönderilmez.</li>
+ </ul>
+ <p>Uygulamayı sildiğinde bu verilerin tamamı cihazından silinir.</p>
 
+ <h2 id="tr-disari">Telefonundan çıkan veriler</h2>
+ <h3>DNS çözümleme</h3>
+ <p>Engellenmeyen DNS sorguları, adreslerin bulunabilmesi için şifreli olarak (DNS-over-HTTPS) seçtiğin sağlayıcıya gönderilir: Cloudflare (varsayılan), Quad9, Google, AdGuard DNS veya kendi girdiğin adres. Seçili sağlayıcıya ulaşılamazsa sorgu yedek olarak Cloudflare veya Quad9'a gider. Bu sağlayıcılar sorguyu ve IP adresini kendi gizlilik politikalarına göre işler. Engellenen sorgular hiçbir yere gönderilmez.</p>
+ <h3>Liste güncellemeleri</h3>
+ <p>Engelleme listeleri GitHub (raw.githubusercontent.com) üzerinden indirilir. Kendi eklediğin listeler doğrudan senin girdiğin adresten indirilir. Bu sunucular, her indirmede olduğu gibi, IP adresini görebilir.</p>
+ <h3>Kullanım analitiği</h3>
+ <p>Uygulamayı geliştirmek için Firebase Analytics (Google) ile anonim kullanım olayları toplarız. Örnekler: açılan ekran, korumanın açılması ya da kapatılması, Pro sayfasının görüntülenmesi, satın almanın başlaması ve tamamlanması, günlük limitin dolması. Firebase bunlara standart cihaz bilgilerini ekler: uygulama örneği kimliği, cihaz modeli, işletim sistemi sürümü, dil, IP adresinden tahmin edilen ülke. <b>Alan adları, DNS sorguları, uygulama listen ve kuralların analitiğe gönderilmez.</b> Reklam kimliği toplanmaz: Android'de reklam kimliği izni uygulamadan kaldırılmıştır, iOS'ta takip izni istenmez.</p>
+ <h3>Bildirimler ve yapılandırma</h3>
+ <p>Duyurular Firebase Cloud Messaging ile gönderilir. Bunun için cihazına bir bildirim belirteci atanır ve uygulama dilinle eşleşen bir konuya (örneğin Türkçe için) abone olunur. Gece raporu, tehdit uyarısı ve deneme hatırlatması gibi bildirimler cihazında oluşturulur. Firebase Remote Config ile özellik ayarları (örneğin günlük limit) indirilir; bu sırada kişisel veri gönderilmez.</p>
+ <h3>Destek</h3>
+ <p>Telegram botumuzu kullanırsan mesajlaşma Telegram üzerinden yapılır ve Telegram'ın gizlilik politikası geçerlidir. Bot hiçbir mesajı ya da kullanıcı bilgisini saklamaz; yalnızca seçtiğin dil düğme bağlantılarında taşınır.</p>
+
+ <h2 id="tr-odeme">Satın almalar</h2>
+ <p>Pro satın almaları Google Play veya App Store tarafından işlenir. Ödeme bilgilerini görmeyiz ve saklamayız.</p>
+ <ul>
+  <li>Satın almayı doğrulamak için uygulama, satın alma belirtecini (Android) ya da işlem numarasını (iOS) sunucu fonksiyonumuza gönderir. Fonksiyon bunu Google'a ya da Apple'a sorar ve uygulamaya yalnızca Pro'nun açık olup olmadığını, planı ve bitiş tarihini döner.</li>
+  <li>iOS'ta bu çağrı Apple'ın cihaz doğrulamasından (App Attest, Firebase App Check) geçer. Bu yalnızca isteğin gerçek uygulamadan geldiğini kanıtlar, kişisel veri içermez.</li>
+  <li>iOS'ta her satın almaya, bu kuruluma özel rastgele bir kimlik eklenir. Bu kimlik seni tanımlamaz.</li>
+  <li>Apple'ın yenileme, iade ve iptal bildirimleri sunucumuzda doğrulanır ve ürün ile olay türü sunucu günlüklerine yazılır.</li>
+ </ul>
+ <p>Satın alma bilgilerini bir kişiyle ya da hesapla eşleştirmeyiz. Ayrı bir veritabanında da tutmayız.</p>
+
+ <h2 id="tr-yapmayiz">Yapmadıklarımız</h2>
+ <ul>
+  <li>Kişisel verini satmayız ve pazarlama amacıyla kimseyle paylaşmayız.</li>
+  <li>Uygulamada reklam göstermeyiz ve reklam kimliği toplamayız.</li>
+  <li>Hesap açtırmayız; adını, e-postanı veya telefon numaranı istemeyiz.</li>
+  <li>Tarama geçmişini, DNS kayıtlarını ya da uygulama listeni sunucularımıza göndermeyiz.</li>
+ </ul>
+
+ <h2 id="tr-sure">Saklama süreleri ve güvenlik</h2>
+ <ul>
+  <li>Cihazdaki DNS kayıtları: 7 gün. Koruma raporunun günlük özetleri: 30 gün.</li>
+  <li>Firebase Analytics verileri: Google Analytics'in veri saklama ayarı süresince, ardından Google tarafından silinir.</li>
+  <li>Sunucu günlükleri (satın alma doğrulaması ve Apple bildirimleri): Google Cloud'un varsayılan saklama süresi olan yaklaşık 30 gün.</li>
+ </ul>
+ <p>DNS sorguları şifreli bağlantıyla gönderilir. Sunucu anahtarları Google Cloud Secret Manager'da tutulur ve uygulamaya hiçbir zaman gönderilmez.</p>
+ <p>Firebase hizmetleri Google tarafından sağlanır ve veriler Türkiye dışındaki sunucularda (özellikle ABD'de) işlenebilir. Bu aktarım Google'ın veri işleme koşullarına ve standart sözleşme hükümlerine dayanır.</p>
+
+ <h2 id="tr-haklar">Hakların</h2>
+ <p>Analitik ve bildirim verilerini hizmeti iyileştirme ve işletme konusundaki meşru menfaatimize dayanarak işleriz. Satın alma doğrulamasını ise seninle yaptığımız sözleşmeyi yerine getirmek için yaparız. KVKK ve GDPR kapsamında verilerine erişme, düzeltme, silme ve işlemeye itiraz etme hakların vardır. Cihazdaki her şeyi uygulamayı silerek kaldırabilirsin. Bildirimleri telefonunun ayarlarından kapatabilirsin. Diğer talepler için aşağıdaki iletişim kanalını kullan.</p>
+ <p>AdWall X 13 yaşından küçük çocuklara yönelik değildir ve onlardan bilerek veri toplamaz.</p>
+
+ <h2 id="tr-iletisim">Değişiklikler ve iletişim</h2>
+ <p>Bu politikayı güncellediğimizde yukarıdaki tarihi değiştiririz. Önemli değişiklikleri uygulama içinden duyururuz.</p>
+ <p class="note">Sorular ve veri talepleri için: Osman Demir, e-posta <a href="mailto:osefe47@gmail.com">osefe47@gmail.com</a> · Telegram <a href="https://t.me/AdWallXBot">@AdWallXBot</a></p>
+</article>
+</main>
+</div>
+
+<!-- ===================== ENGLISH ===================== -->
+<div id="en-page" lang="en" hidden>
+<header class="hero band">
+ <div class="wrap">
+  <div class="top">
+   <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 7v8c0 7.5 5.1 13.6 12 15 6.9-1.4 12-7.5 12-15V7z" fill="#6366f1"/><path d="m10.5 16 4 4 7-8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>AdWall X</div>
+   <div class="lang"><a href="#tr">Türkçe</a><a href="#en" aria-current="true">English</a></div>
+  </div>
+  <h1>Your browsing stays on your phone</h1>
+  <p class="lead">AdWall X blocks ads and trackers at the DNS level, inside your phone. There is no account, no ads, and the sites you visit are never sent to our servers. Here is what stays on your device, and what leaves it and why.</p>
+  <div class="flow">
+   <section class="box">
+    <h2><i style="background:var(--ok)"></i>Stays on your phone</h2>
+    <p>Stored only on your device and sent to no one.</p>
+    <ul>
+     <li><b>DNS query log</b><span>Domain, time and decision. Deleted after 7 days.</span></li>
+     <li><b>Statistics and reports</b><span>Block counts, digital footprint, protection report.</span></li>
+     <li><b>Your rules, lists and focus schedules</b><span>And all of your settings.</span></li>
+     <li><b>Link check</b><span>Links are checked on the device.</span></li>
+     <li><b>App list (Android)</b><span>Used on the device to match queries to apps.</span></li>
+    </ul>
+   </section>
+   <section class="box">
+    <h2><i style="background:var(--out)"></i>Leaves your phone</h2>
+    <p>Only to make the service work, for these purposes.</p>
+    <ul>
+     <li><b>DNS queries that are not blocked</b><span>Encrypted, to the DNS provider you choose.</span></li>
+     <li><b>List downloads</b><span>Blocklists from GitHub or from addresses you add.</span></li>
+     <li><b>Anonymous usage events</b><span>Firebase Analytics. No domains or queries.</span></li>
+     <li><b>Purchase verification</b><span>Only a transaction id, checked with Google or Apple.</span></li>
+     <li><b>Notifications and configuration</b><span>Firebase Cloud Messaging and Remote Config.</span></li>
+    </ul>
+   </section>
+  </div>
+  <div class="never"><span>No account</span><span>No ads</span><span>No advertising ID</span><span>No data sales</span><span>No browsing history on our servers</span></div>
+  <p class="updated">Last updated: 18 December 2026 · Applies to Android and iOS.</p>
+ </div>
+</header>
+
+<nav class="scroll" aria-label="Sections">
+ <a href="#en-scope">Scope</a><a href="#en-device">On device</a><a href="#en-leaves">What leaves</a><a href="#en-purchases">Purchases</a><a href="#en-never">What we don't do</a><a href="#en-retention">Retention</a><a href="#en-rights">Your rights</a><a href="#en-contact">Contact</a>
+</nav>
+
+<main class="band">
+<article>
+ <h2 id="en-scope">Scope</h2>
+ <p>This policy covers the AdWall X apps for Android and iOS, the server functions they use and the Telegram support bot (@AdWallXBot). "We" means Osman Demir, the developer of AdWall X. We collect no data for any purpose not described here.</p>
+
+ <h2 id="en-device">Data that stays on your phone</h2>
+ <p>Protection runs through a local VPN connection on your phone. It only handles DNS queries; your traffic is not routed to a remote VPN server. The following is stored only on your device and is never sent to us:</p>
+ <ul>
+  <li><b>DNS query log:</b> the domain, the time, whether it was blocked and which list or rule decided. On Android the app that made the query is recorded too. Entries are deleted after 7 days. By default only blocked queries are logged; logging allowed queries can be switched on or off in settings.</li>
+  <li><b>Statistics:</b> block counts, daily limit use, your digital footprint (tracker companies and their countries) and the protection report are calculated on the device from this log. Daily summaries for the report are kept for 30 days. An exported report is saved only where you choose.</li>
+  <li><b>Your settings:</b> rules, lists you add, focus schedules, your chosen DNS provider and other preferences.</li>
+  <li><b>Link check:</b> links you check are compared against the lists on your device and are not sent anywhere.</li>
+  <li><b>Installed apps (Android only):</b> the app list is read on the device to match queries to apps and offer per-app control; it is not sent anywhere.</li>
+ </ul>
+ <p>Uninstalling the app removes all of this from your device.</p>
+
+ <h2 id="en-leaves">Data that leaves your phone</h2>
+ <h3>DNS resolution</h3>
+ <p>DNS queries that are not blocked are sent encrypted (DNS-over-HTTPS) to the provider you choose, so addresses can be found: Cloudflare (default), Quad9, Google, AdGuard DNS or an address you enter. If that provider cannot be reached, the query falls back to Cloudflare or Quad9. These providers handle the query and your IP address under their own privacy policies. Blocked queries are sent nowhere.</p>
+ <h3>List updates</h3>
+ <p>Blocklists are downloaded from GitHub (raw.githubusercontent.com). Lists you add are downloaded straight from the address you entered. As with any download, these servers can see your IP address.</p>
+ <h3>Usage analytics</h3>
+ <p>To improve the app we collect anonymous usage events with Firebase Analytics (Google). Examples: which screen was opened, protection turned on or off, the Pro page viewed, a purchase started or completed, the daily limit reached. Firebase adds standard device information: an app instance ID, device model, OS version, language and a country estimated from the IP address. <b>Domains, DNS queries, your app list and your rules are never sent to analytics.</b> No advertising ID is collected: the Android app has the advertising ID permission removed, and the iOS app does not ask for tracking permission.</p>
+ <h3>Notifications and configuration</h3>
+ <p>Announcements are sent with Firebase Cloud Messaging. For this your device gets a notification token and is subscribed to a topic that matches the app language. The night report, threat alerts and the trial reminder are created on your device. Feature settings (such as the daily limit) are downloaded with Firebase Remote Config; no personal data is sent for this.</p>
+ <h3>Support</h3>
+ <p>If you use our Telegram bot, messages go through Telegram and Telegram's privacy policy applies. The bot stores no messages and no user information; only your chosen language travels inside its button links.</p>
+
+ <h2 id="en-purchases">Purchases</h2>
+ <p>Pro purchases are processed by Google Play or the App Store. We never see or store payment details.</p>
+ <ul>
+  <li>To verify a purchase, the app sends its purchase token (Android) or transaction id (iOS) to our server function. The function checks it with Google or Apple and returns only whether Pro is active, the plan and the expiry date.</li>
+  <li>On iOS this call passes Apple's device check (App Attest, through Firebase App Check). It only proves that the request comes from the genuine app and contains no personal data.</li>
+  <li>On iOS each purchase carries a random id unique to this installation. It does not identify you.</li>
+  <li>Apple's renewal, refund and cancellation notices are verified on our server, and the product and event type are written to the server logs.</li>
+ </ul>
+ <p>We do not link purchase information to a person or an account, and we keep no separate database of it.</p>
+
+ <h2 id="en-never">What we don't do</h2>
+ <ul>
+  <li>We do not sell your personal data or share it with anyone for marketing.</li>
+  <li>We show no ads in the app and collect no advertising ID.</li>
+  <li>There is no account; we never ask for your name, email or phone number.</li>
+  <li>We never send your browsing history, DNS log or app list to our servers.</li>
+ </ul>
+
+ <h2 id="en-retention">Retention and security</h2>
+ <ul>
+  <li>DNS log on the device: 7 days. Daily summaries for the protection report: 30 days.</li>
+  <li>Firebase Analytics data: for the Google Analytics data retention period, after which Google deletes it.</li>
+  <li>Server logs (purchase verification and Apple notices): about 30 days, Google Cloud's default.</li>
+ </ul>
+ <p>DNS queries travel over encrypted connections. Server keys are kept in Google Cloud Secret Manager and are never sent to the app.</p>
+ <p>Firebase services are provided by Google, and data may be processed on servers outside your country, mainly in the United States. These transfers rely on Google's data processing terms and standard contractual clauses.</p>
+
+ <h2 id="en-rights">Your rights</h2>
+ <p>We process analytics and notification data based on our legitimate interest in running and improving the service. Purchase verification is necessary to perform our contract with you. Under the GDPR, the Turkish KVKK and similar laws you can access, correct or delete your data and object to its processing. You can remove everything on your device by uninstalling the app, and turn notifications off in your phone's settings. For any other request, use the contact below.</p>
+ <p>AdWall X is not directed at children under 13 and does not knowingly collect data from them.</p>
+
+ <h2 id="en-contact">Changes and contact</h2>
+ <p>When we update this policy we change the date above. Important changes are announced in the app.</p>
+ <p class="note">For questions and data requests: Osman Demir, email <a href="mailto:osefe47@gmail.com">osefe47@gmail.com</a> · Telegram <a href="https://t.me/AdWallXBot">@AdWallXBot</a></p>
+</article>
+</main>
+</div>
+
+<footer class="band">AdWall X · Osman Demir</footer>
+
+<script>
+{
+  const tr = document.getElementById('tr-page');
+  const en = document.getElementById('en-page');
+  const show = () => {
+    const h = location.hash.slice(1);
+    const english = h === 'en' || h.startsWith('en-') ||
+      (!h && !(navigator.language || '').toLowerCase().startsWith('tr'));
+    tr.hidden = english;
+    en.hidden = !english;
+    document.documentElement.lang = english ? 'en' : 'tr';
+    if (h === 'en' || h === 'tr') window.scrollTo(0, 0);
+  };
+  addEventListener('hashchange', show);
+  show();
+}
+</script>
 </body>
 </html>
